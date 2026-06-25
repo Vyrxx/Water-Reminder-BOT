@@ -3,7 +3,7 @@ import schedule
 import re
 import time
 
-bot = telebot.TeleBot("8506710372:AAF443mH3j92MRW34fY3Go77zQs0DdvTYDY")
+bot = telebot.TeleBot("HERE YOUR BOT'S TOKEN")
 #bot  = t.me/sigmatropismbot
 users = {}
 
