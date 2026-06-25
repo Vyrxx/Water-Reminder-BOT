@@ -5,6 +5,7 @@ This telegram bot will remind you to drink water
 
 - You can change the time
 - You can check your status
+- Made in Russian
 - etc.
 
 
